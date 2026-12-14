@@ -1,2 +1,2 @@
 # vertax
-singularity
+singularity - quant project
