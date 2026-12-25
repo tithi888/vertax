@@ -1,0 +1,27 @@
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# API keys and secrets
+.env
+.env.*
+
+# Raw downloaded data
+data/raw/
+
+# Build output
+build/
+dist/
+
+# IDE files
+.vscode/
+.idea/
